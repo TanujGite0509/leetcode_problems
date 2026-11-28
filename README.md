@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/TanujGite0509/leetcode_problems/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/TanujGite0509/leetcode_problems/tree/master/0013-roman-to-integer) |
 | [0189-rotate-array](https://github.com/TanujGite0509/leetcode_problems/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/TanujGite0509/leetcode_problems/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/TanujGite0509/leetcode_problems/tree/master/0268-missing-number) |
 | [0412-fizz-buzz](https://github.com/TanujGite0509/leetcode_problems/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/TanujGite0509/leetcode_problems/tree/master/0509-fibonacci-number) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/TanujGite0509/leetcode_problems/tree/master/0027-remove-element) |
 | [0125-valid-palindrome](https://github.com/TanujGite0509/leetcode_problems/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/TanujGite0509/leetcode_problems/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/TanujGite0509/leetcode_problems/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/TanujGite0509/leetcode_problems/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/TanujGite0509/leetcode_problems/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/TanujGite0509/leetcode_problems/tree/master/0349-intersection-of-two-arrays) |
@@ -101,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/TanujGite0509/leetcode_problems/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/TanujGite0509/leetcode_problems/tree/master/0013-roman-to-integer) |
+| [0202-happy-number](https://github.com/TanujGite0509/leetcode_problems/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/TanujGite0509/leetcode_problems/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/TanujGite0509/leetcode_problems/tree/master/0349-intersection-of-two-arrays) |
 ## Binary Search
@@ -119,4 +122,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0136-single-number](https://github.com/TanujGite0509/leetcode_problems/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/TanujGite0509/leetcode_problems/tree/master/0268-missing-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/TanujGite0509/leetcode_problems/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
