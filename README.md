@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1991-find-the-middle-index-in-array](https://github.com/TanujGite0509/leetcode_problems/tree/master/1991-find-the-middle-index-in-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/TanujGite0509/leetcode_problems/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/TanujGite0509/leetcode_problems/tree/master/2161-partition-array-according-to-given-pivot) |
+| [2404-most-frequent-even-element](https://github.com/TanujGite0509/leetcode_problems/tree/master/2404-most-frequent-even-element) |
 | [2460-apply-operations-to-an-array](https://github.com/TanujGite0509/leetcode_problems/tree/master/2460-apply-operations-to-an-array) |
 | [2574-left-and-right-sum-differences](https://github.com/TanujGite0509/leetcode_problems/tree/master/2574-left-and-right-sum-differences) |
 | [2670-find-the-distinct-difference-array](https://github.com/TanujGite0509/leetcode_problems/tree/master/2670-find-the-distinct-difference-array) |
@@ -138,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/TanujGite0509/leetcode_problems/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/TanujGite0509/leetcode_problems/tree/master/0349-intersection-of-two-arrays) |
 | [0560-subarray-sum-equals-k](https://github.com/TanujGite0509/leetcode_problems/tree/master/0560-subarray-sum-equals-k) |
+| [2404-most-frequent-even-element](https://github.com/TanujGite0509/leetcode_problems/tree/master/2404-most-frequent-even-element) |
 | [2670-find-the-distinct-difference-array](https://github.com/TanujGite0509/leetcode_problems/tree/master/2670-find-the-distinct-difference-array) |
 ## Binary Search
 |  |
@@ -186,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/TanujGite0509/leetcode_problems/tree/master/0169-majority-element) |
+| [2404-most-frequent-even-element](https://github.com/TanujGite0509/leetcode_problems/tree/master/2404-most-frequent-even-element) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
