@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2235-add-two-integers](https://github.com/TanujGite0509/leetcode_problems/tree/master/2235-add-two-integers) |
 | [2396-strictly-palindromic-number](https://github.com/TanujGite0509/leetcode_problems/tree/master/2396-strictly-palindromic-number) |
 | [2469-convert-the-temperature](https://github.com/TanujGite0509/leetcode_problems/tree/master/2469-convert-the-temperature) |
+| [2600-k-items-with-the-maximum-sum](https://github.com/TanujGite0509/leetcode_problems/tree/master/2600-k-items-with-the-maximum-sum) |
 | [3875-construct-uniform-parity-array-i](https://github.com/TanujGite0509/leetcode_problems/tree/master/3875-construct-uniform-parity-array-i) |
 ## Dynamic Programming
 |  |
@@ -198,4 +199,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/TanujGite0509/leetcode_problems/tree/master/0169-majority-element) |
+## Greedy
+|  |
+| ------- |
+| [2600-k-items-with-the-maximum-sum](https://github.com/TanujGite0509/leetcode_problems/tree/master/2600-k-items-with-the-maximum-sum) |
 <!---LeetCode Topics End-->
